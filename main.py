@@ -9,9 +9,9 @@ from scholarly import scholarly
 import traceback
 
 # --- КОНФИГ ---
-TOKEN = "8681229599:AAHrWrohfscH1DFvTXp4pVB9EMr6hyBHYKA"
-GROQ_KEY = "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"
-PAYMENT_TOKEN = "6618536796:TEST:545158" 
+TOKEN = os.getenv("TOKEN")
+GROQ_KEY = os.getenv("GROQ_KEY")
+PAYMENT_TOKEN = os.getenv("PAYMENT_TOKEN")
 
 bot = telebot.TeleBot(TOKEN)
 client = Groq(api_key=GROQ_KEY)
